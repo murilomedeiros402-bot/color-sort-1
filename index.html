@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Sort</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="game">
+    <header>
+      <div>
+        <h1>Color Sort</h1>
+        <p>Organize as cores!</p>
+      </div>
+      <button id="settings" class="settings">⚙️</button>
+    </header>
+
+    <div class="info">
+      <span id="levelLabel">Nível 1</span>
+      <span>Movimentos: <b id="moves">0</b></span>
+    </div>
+
+    <div class="best-info">
+      🏆 Recorde: <b id="bestLabel">—</b>
+    </div>
+
+    <div id="bottles" class="bottles"></div>
+
+    <p id="message">Escolha uma garrafa para começar.</p>
+
+    <div class="actions">
+      <button id="undo" class="secondary">↶ Desfazer</button>
+      <button id="hint" class="secondary">💡 Dica</button>
+      <button id="levelsBtn" class="secondary">▦ Níveis</button>
+      <button id="restart">↻ Reiniciar</button>
+    </div>
+  </main>
+
+  <!-- CONFIGURAÇÕES -->
+  <div id="settingsModal" class="modal">
+    <div class="modal-content">
+      <button id="closeSettings" class="close">✕</button>
+      <h2>Personalização</h2>
+      <p>Escolha seu fundo favorito.</p>
+
+      <div class="themes">
+        <button class="theme" data-theme="navy">
+          <span class="color navy"></span>Azul noturno
+        </button>
+
+        <button class="theme" data-theme="purple">
+          <span class="color purple"></span>Roxo profundo
+        </button>
+
+        <button class="theme" data-theme="green">
+          <span class="color green"></span>Verde floresta
+        </button>
+
+        <button class="theme" data-theme="black">
+          <span class="color black"></span>Preto elegante
+        </button>
+
+        <button class="theme" data-theme="ocean">
+          <span class="color ocean"></span>Azul oceano
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SELEÇÃO DE NÍVEIS -->
+  <div id="levelsModal" class="modal">
+    <div class="modal-content levels-content">
+      <button id="closeLevels" class="close">✕</button>
+      <h2>Selecionar nível</h2>
+      <p>Escolha uma fase desbloqueada.</p>
+
+      <div id="levelsGrid" class="levels-grid"></div>
+    </div>
+  </div>
+
+  <!-- VITÓRIA -->
+  <div id="victoryModal" class="modal">
+    <div class="modal-content victory-content">
+      <div class="trophy">🏆</div>
+      <h2>Você conseguiu!</h2>
+      <p id="victoryText">Nível concluído!</p>
+      <p id="recordText" class="record-text"></p>
+      <button id="continueBtn" class="primary">
+        Próximo nível →
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
